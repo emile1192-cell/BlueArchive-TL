@@ -1,0 +1,40 @@
+{
+  "name": "hodo_cards_1920x1080",
+  "size": [1920, 1080],
+  "slots": [
+    {
+      "slot_id": 0,
+      "art": [1296, 828, 1404, 902],
+      "cost_badge": [1284, 760, 1342, 836],
+      "cancel": [1265, 906, 1420, 938]
+    },
+    {
+      "slot_id": 1,
+      "art": [1450, 828, 1558, 902],
+      "cost_badge": [1438, 760, 1496, 836],
+      "cancel": [1419, 906, 1574, 938]
+    },
+    {
+      "slot_id": 2,
+      "art": [1604, 828, 1712, 902],
+      "cost_badge": [1592, 760, 1650, 836],
+      "cancel": [1573, 906, 1728, 938]
+    }
+  ],
+  "speed": [1765, 835, 1905, 905],
+  "cancel_template": "hodo_cancel_template.json",
+  "thresholds": {
+    "cancel_red_fraction": 0.12,
+    "cancel_text_score": 0.30,
+    "blue_badge_fraction": 0.12,
+    "dark_badge_fraction": 0.10,
+    "art_signature_size": [16, 12],
+    "art_similarity_same": 0.62,
+    "art_saturation_available": 24.0,
+    "art_min_std": 8.0,
+    "stable_frames_confirm": 5,
+    "badge_stable_frames": 3,
+    "speed_yellow_min_r": 160,
+    "speed_white_min_b": 170
+  }
+}

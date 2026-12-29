@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "bosses": [
+    {
+      "id": "hod",
+      "name": "ホド",
+      "aliases": ["ホド", "HOD", "Hod"],
+      "omit_targets": ["ホド", "本体"],
+      "gimmick_targets": ["左ピラー", "右ピラー"],
+      "prompt_hint": "ホド戦。攻撃対象はボス本体なら「本体」、ピラーは「左ピラー」「右ピラー」を区別すること。"
+    },
+    {
+      "id": "hieronymus",
+      "name": "ヒエロニムス",
+      "aliases": ["ヒエロニムス", "ヒエロ", "Hieronymus"],
+      "omit_targets": ["ヒエロニムス", "ヒエロ", "本体"],
+      "gimmick_targets": ["緑聖遺物", "赤聖遺物"],
+      "prompt_hint": "ヒエロニムス戦。回復・対象は「緑聖遺物」「赤聖遺物」と味方生徒を明確に区別すること。ボス本体は「本体」。"
+    },
+    {
+      "id": "binah",
+      "name": "ビナー",
+      "aliases": ["ビナー", "Binah"],
+      "omit_targets": ["ビナー", "本体"],
+      "gimmick_targets": [],
+      "prompt_hint": "ビナー戦。敵対象は基本的に「本体」。砂嵐・フェーズ移行暗転前後の時計に注意。"
+    },
+    {
+      "id": "chesed",
+      "name": "ケセド",
+      "aliases": ["ケセド", "Chesed"],
+      "omit_targets": ["ケセド", "本体"],
+      "gimmick_targets": ["雑魚", "前衛雑魚", "後衛雑魚"],
+      "has_mid_battle_hp_bar": true,
+      "multi_phase": true,
+      "prompt_hint": "ケセド戦。前半道中は「雑魚」、ボス部屋での本体攻撃は「本体」と表記すること。"
+    },
+    {
+      "id": "shirokuro",
+      "name": "シロ＆クロ",
+      "aliases": ["シロ＆クロ", "シロクロ", "シロ&クロ", "ShiroKuro"],
+      "omit_targets": ["シロ", "クロ", "シロ＆クロ", "本体"],
+      "gimmick_targets": [],
+      "multi_phase": true,
+      "prompt_hint": "シロ＆クロ戦。移動スキルは移動先（例: 左上/右下等）が分かれば記載、敵攻撃は「本体」。"
+    },
+    {
+      "id": "perorodzilla",
+      "name": "ペロロジラ",
+      "aliases": ["ペロロジラ", "ペロロ", "Perorodzilla"],
+      "omit_targets": ["ペロロジラ", "本体"],
+      "gimmick_targets": ["ミニペロロ", "光るミニペロロ"],
+      "prompt_hint": "ペロロジラ戦。ボス本体は「本体」、召喚体は「ミニペロロ」「光るミニペロロ」を区別すること。"
+    },
+    {
+      "id": "kaiten",
+      "name": "カイテンジャー",
+      "aliases": ["カイテンジャー", "カイテン", "Kaitenger", "KAITEN"],
+      "omit_targets": ["カイテンジャー", "カイテンFX", "本体"],
+      "gimmick_targets": ["レッド", "ブラック", "イエロー", "ピンク", "グリーン"],
+      "multi_phase": true,
+      "prompt_hint": "カイテンジャー戦。前半5人は色名または「中央」等、後半ロボは「本体」と表記すること。"
+    },
+    {
+      "id": "goz",
+      "name": "ゴズ",
+      "aliases": ["ゴズ", "Goz"],
+      "omit_targets": ["ゴズ", "本体"],
+      "gimmick_targets": ["左分身", "中央分身", "右分身", "雑魚"],
+      "multi_phase": true,
+      "prompt_hint": "ゴズ戦。後半の分身フェーズで本物・位置が分かる場合は「左/中央/右」または「本体」と表記。移動スキルは誘導先を記載。"
+    },
+    {
+      "id": "gregorius",
+      "name": "グレゴリオ",
+      "aliases": ["グレゴリオ", "Gregorius"],
+      "omit_targets": ["グレゴリオ", "本体"],
+      "gimmick_targets": ["オルガン", "聖歌隊"],
+      "prompt_hint": "グレゴリオ戦。ギミック対象の「オルガン」や「聖歌隊」へのスキルは対象名を明記、本体は「本体」。"
+    },
+    {
+      "id": "hovercraft",
+      "name": "ホバークラフト",
+      "aliases": ["ホバークラフト", "ホバクラ", "ワカモ", "Hovercraft"],
+      "omit_targets": ["ホバークラフト", "ワカモ", "本体"],
+      "gimmick_targets": ["ミサイル誘導装置", "ミサイル", "タレット"],
+      "multi_phase": true,
+      "prompt_hint": "ホバークラフト戦。前半ワカモ・後半本体は「本体」、後半ギミックは「ミサイル誘導装置」「ミサイル」を区別すること。"
+    },
+    {
+      "id": "kurokage",
+      "name": "クロカゲ",
+      "aliases": ["クロカゲ", "Kurokage"],
+      "omit_targets": ["クロカゲ", "本体"],
+      "gimmick_targets": ["鱗片"],
+      "multi_phase": true,
+      "prompt_hint": "クロカゲ戦。本体は「本体」、複数巻き込みや「鱗片」狙いの場合は対象を明記すること。"
+    },
+    {
+      "id": "geburah",
+      "name": "ゲブラ",
+      "aliases": ["ゲブラ", "Geburah"],
+      "omit_targets": ["ゲブラ", "本体"],
+      "gimmick_targets": ["ラジエーター", "氷柱"],
+      "prompt_hint": "ゲブラ戦。回復・起動対象が「ラジエーター」の場合は明記し、敵ギミック「氷柱」と「本体」を区別すること。"
+    },
+    {
+      "id": "yesod",
+      "name": "イェソド",
+      "aliases": ["イェソド", "イエソド", "Yesod"],
+      "omit_targets": ["イェソド", "イエソド", "本体"],
+      "gimmick_targets": ["赤柱", "青柱", "左柱", "右柱", "右腕"],
+      "multi_phase": true,
+      "prompt_hint": "イェソド戦。柱（赤柱/青柱/左柱/右柱）や「右腕」と「本体」を明確に区別すること。"
+    },
+    {
+      "id": "drumcrab",
+      "name": "ドラム缶ガニ",
+      "aliases": ["ドラム缶ガニ", "カニ", "DrumCrab"],
+      "omit_targets": ["ドラム缶ガニ", "本体"],
+      "gimmick_targets": ["クレーン", "砲台", "左ハサミ", "右ハサミ"],
+      "prompt_hint": "ドラム缶ガニ戦。本体は「本体」、部位（砲台・ハサミ）やギミック「クレーン」対象時は明記すること。"
+    },
+    {
+      "id": "nightmare_express",
+      "name": "悪夢急行",
+      "aliases": ["悪夢急行", "ナイトメアトレイン", "NightmareExpress"],
+      "omit_targets": ["悪夢急行", "本体"],
+      "gimmick_targets": ["左猿", "右猿", "小さいサル", "ブレーキ", "駅弁ドローン"],
+      "multi_phase": true,
+      "prompt_hint": "悪夢急行（ナイトメアトレイン）戦。前半（猿2匹×2回）は「左猿」「右猿」、後半本体フェーズは本体なら「本体」、口から出る雑魚は「小さいサル」、ギミックは「ブレーキ」「駅弁ドローン」を明確に区別すること。"
+    }
+  ]
+}

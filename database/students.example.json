@@ -1,0 +1,23 @@
+{
+  "_comment": "BlueArchive-TL オフライン生徒仕様データ見本。実行時に外部URLへはアクセスしません。SchaleDB の data/jp/students.json から必要な生徒だけ抜粋・変換して database/students.json として配置しても使えます。",
+  "students": [
+    {
+      "id": 0,
+      "name": "生徒A",
+      "short_name": "略A",
+      "role": "striker",
+      "ex_cost": 3,
+      "target_kind": "enemy_single",
+      "special_type": "normal"
+    },
+    {
+      "id": 1,
+      "name": "生徒B",
+      "short_name": "略B",
+      "role": "special",
+      "ex_cost": 4,
+      "target_kind": "ally_single",
+      "special_type": "normal"
+    }
+  ]
+}

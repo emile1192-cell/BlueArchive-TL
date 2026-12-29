@@ -1,0 +1,16 @@
+{
+  "_comment": "確定したバフ対象・攻撃対象（敵個体・部位・位置含む）を記載する見本。文字列でも、target/part/target_kind の構造化オブジェクトでも記載できます。",
+  "targets": {
+    "f904": "ミカ",
+    "f5044": {
+      "target": "ピラー",
+      "part": "左",
+      "target_kind": "enemy"
+    },
+    "f13252": {
+      "target": "ホド",
+      "part": "本体",
+      "target_kind": "enemy"
+    }
+  }
+}
